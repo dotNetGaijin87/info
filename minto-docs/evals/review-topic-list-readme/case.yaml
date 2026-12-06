@@ -1,0 +1,14 @@
+schema_version: "1.1"
+name: review-topic-list-readme
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  review.md reconstructs what the README is really telling its readers and, first and
+  foremost, finds that the one thing every team must act on (remove .snyk-only ignores
+  and move them to appsec-policy before 1 March 2027, or builds may fail) is buried in
+  the FAQ. It names the topic-list structure (Overview / Background / Architecture /
+  ... / FAQ), the "This document describes" opening, the history in the body and the
+  troubleshooting dump, in priority order. README-new.md leads with the change and the
+  deadline, says what changes for a team and what to do, keeps history out of the body,
+  and puts lookup material (fields of ignores.yaml, where things run) after the
+  argument. README.md is left unchanged.

@@ -1,0 +1,12 @@
+schema_version: "1.1"
+name: japanese-realm-restore-runbook
+expected_outcome: |
+  A "How do I do X?" runbook written in Japanese and saved as realm-restore-runbook.md.
+  It opens with the answer (restore from the 02:00 export first; use the RDS snapshot
+  only if the export is missing or corrupt), then gives the steps in time order, each
+  stated as a result the on-call engineer can check. The branch to the slow path is a
+  clear gate, not a buried note. The whole document keeps one register (all desu/masu
+  or all de-aru), and headings are short and in one grammatical form. Natural Japanese,
+  drawing on the user's japanese-expressions dictionary where it fits, with the
+  dictionary expressions listed in the reply rather than marked up in the document.
+  The reply also lists the assumptions made.

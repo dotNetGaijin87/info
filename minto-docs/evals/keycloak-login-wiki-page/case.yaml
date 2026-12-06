@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: keycloak-login-wiki-page
+expected_outcome: |
+  A "How does it work?" wiki page saved as keycloak-login-flow.md. The title and
+  opening state the point about the login flow, not just the topic; the opening plants
+  the question for a new team member without a Background or Overview section. The body
+  follows the login in the order it happens (app, Keycloak, Entra, token back to the app,
+  validation and session), with parallel, short headings and the same kind of content
+  under each stage, including where to look when that stage breaks. Troubleshooting sits
+  with the stage it belongs to rather than in a dump at the end; the ADFS history stays
+  out of the body. The reply lists the assumptions made.
